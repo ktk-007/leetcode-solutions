@@ -31,3 +31,4 @@ Each problem has its own folder, named `<number>-<problem-slug>`, holding one fi
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | [C++](2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.cpp) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | [C++](2256-minimum-average-difference/solution.cpp) |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | [C++](2295-replace-elements-in-an-array/solution.cpp) |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | [C++](3884-first-matching-character-from-both-ends/solution.cpp) |
